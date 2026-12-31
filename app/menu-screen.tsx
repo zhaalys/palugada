@@ -106,6 +106,23 @@ export default function MenuScreen() {
             <GearIcon />
           </span>
         </div>
+
+        <p className="mobile-desktop-hint absolute right-3 bottom-4 z-20 max-w-[170px] items-center gap-1.5 text-right text-[10px] font-semibold leading-tight text-sky-100/85 drop-shadow-[0_2px_6px_rgba(0,20,60,0.7)]">
+          <svg
+            viewBox="0 0 24 24"
+            className="h-4 w-4 shrink-0"
+            fill="none"
+            stroke="currentColor"
+            strokeWidth="2"
+            strokeLinecap="round"
+            strokeLinejoin="round"
+            aria-hidden="true"
+          >
+            <rect x="2.5" y="4" width="19" height="12" rx="2" />
+            <path d="M8 20h8M12 16v4" />
+          </svg>
+          <span>Disarankan buka di laptop/PC untuk tampilan terbaik</span>
+        </p>
       </aside>
 
       <div className="rotate-overlay fixed inset-0 z-[100] flex-col items-center justify-center gap-6 bg-[linear-gradient(160deg,#0a2f68_0%,#061a3d_60%,#04122b_100%)] px-8 text-center">
@@ -138,7 +155,8 @@ export default function MenuScreen() {
           </p>
           <p className="mt-2 text-sm leading-relaxed text-sky-100/80">
             Halaman ini paling seru dibuka dalam posisi miring. Putar HP kamu ke
-            landscape untuk melanjutkan.
+            landscape untuk melanjutkan. Disarankan buka di laptop/PC untuk tampilan
+            terbaik.
           </p>
         </div>
         <div className="mt-2 h-1 w-24 rounded-full bg-sky-400/40" />

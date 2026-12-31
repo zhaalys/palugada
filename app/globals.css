@@ -87,6 +87,10 @@ a,
   display: block;
 }
 
+.mobile-desktop-hint {
+  display: none;
+}
+
 @media (orientation: landscape) and (max-width: 950px) {
   .hero-photo {
     left: 45%;
@@ -118,6 +122,10 @@ a,
   .decor-waves,
   .decor-scrim {
     display: none;
+  }
+
+  .mobile-desktop-hint {
+    display: flex;
   }
 }
 
