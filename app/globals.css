@@ -66,3 +66,78 @@ a,
   animation: rotate-hint 2.4s ease-in-out infinite;
   transform-origin: 50% 50%;
 }
+
+.hero-photo-img {
+  object-fit: cover;
+}
+
+.side-panel {
+  width: 100%;
+}
+
+.panel-mobile-bg {
+  display: block;
+}
+
+.decor-scrim {
+  display: none;
+}
+
+.decor-waves {
+  display: block;
+}
+
+@media (orientation: landscape) and (max-width: 950px) {
+  .hero-photo {
+    left: 45%;
+    top: 10px;
+    right: 10px;
+    bottom: 10px;
+  }
+
+  .hero-photo::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: radial-gradient(circle at 50% 50%, rgba(42, 130, 230, 0.35), transparent 70%);
+    border-radius: 18px;
+  }
+
+  .hero-photo-img {
+    object-fit: contain;
+  }
+
+  .side-panel {
+    width: 45%;
+  }
+
+  .panel-mobile-bg {
+    display: block;
+  }
+
+  .decor-waves,
+  .decor-scrim {
+    display: none;
+  }
+}
+
+@media (orientation: portrait) and (max-width: 900px) {
+  .decor-waves,
+  .decor-scrim {
+    display: none;
+  }
+}
+
+@media (min-width: 951px) {
+  .side-panel {
+    width: 40%;
+  }
+
+  .panel-mobile-bg {
+    display: none;
+  }
+
+  .decor-scrim {
+    display: block;
+  }
+}

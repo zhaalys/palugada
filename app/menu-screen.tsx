@@ -7,26 +7,26 @@ export default function MenuScreen() {
   const [panelOpen, setPanelOpen] = useState(true);
 
   return (
-    <main className="relative h-dvh w-full overflow-hidden bg-slate-950 font-sans text-white">
-      <div className="absolute inset-0">
+    <main className="relative h-dvh w-full overflow-hidden bg-[#06214d] font-sans text-white">
+      <div className="hero-photo absolute inset-0">
         <Image
           src="/bg-new.jpg"
           alt="Kenangan Palugada"
           fill
           priority
           sizes="100vw"
-          className="object-cover object-center"
+          className="hero-photo-img object-cover object-center"
         />
       </div>
 
       <div
-        className={`pointer-events-none absolute inset-0 z-[5] bg-cover bg-center transition-transform duration-500 ease-out ${
+        className={`decor-waves pointer-events-none absolute inset-0 z-[5] bg-cover bg-center transition-transform duration-500 ease-out ${
           panelOpen ? "translate-x-0" : "-translate-x-[42%]"
         }`}
         style={{ backgroundImage: "url('/bg-kiri.png')" }}
       />
       <div
-        className={`pointer-events-none absolute inset-0 z-[6] hidden bg-[linear-gradient(90deg,rgba(5,27,63,0.88)_0%,rgba(7,42,88,0.7)_26%,rgba(10,56,112,0.35)_48%,transparent_68%)] transition-transform duration-500 ease-out min-[560px]:block ${
+        className={`decor-scrim pointer-events-none absolute inset-0 z-[6] bg-[linear-gradient(90deg,rgba(5,27,63,0.88)_0%,rgba(7,42,88,0.7)_26%,rgba(10,56,112,0.35)_48%,transparent_68%)] transition-transform duration-500 ease-out ${
           panelOpen ? "translate-x-0" : "-translate-x-full"
         }`}
       />
@@ -42,11 +42,11 @@ export default function MenuScreen() {
       </button>
 
       <aside
-        className={`absolute inset-y-0 left-0 z-10 flex w-full flex-col overflow-hidden transition-transform duration-500 ease-out min-[560px]:w-[42%] lg:w-[40%] ${
+        className={`side-panel absolute inset-y-0 left-0 z-10 flex flex-col overflow-hidden transition-transform duration-500 ease-out ${
           panelOpen ? "translate-x-0" : "-translate-x-full"
         }`}
       >
-        <div className="absolute inset-0 bg-[linear-gradient(140deg,rgba(6,24,58,0.92)_0%,rgba(10,43,96,0.86)_50%,rgba(22,82,156,0.72)_100%)] min-[560px]:hidden" />
+        <div className="panel-mobile-bg absolute inset-0 bg-[linear-gradient(140deg,rgba(6,24,58,0.94)_0%,rgba(10,43,96,0.9)_50%,rgba(22,82,156,0.82)_100%)]" />
 
         <div className="panel-scroll relative z-10 flex h-full flex-col overflow-y-auto px-[8%] pt-[64px] pb-[84px] [scrollbar-color:rgba(125,211,252,0.45)_transparent] [scrollbar-width:thin] min-[560px]:px-5 min-[560px]:pt-[54px] min-[560px]:pb-[68px] lg:px-10 lg:pt-[72px] lg:pb-[104px]">
           <div className="shrink-0 drop-shadow-[0_10px_24px_rgba(2,16,42,0.55)]">
