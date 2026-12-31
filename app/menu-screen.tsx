@@ -48,7 +48,7 @@ export default function MenuScreen() {
       >
         <div className="panel-mobile-bg absolute inset-0 bg-[linear-gradient(140deg,rgba(6,24,58,0.94)_0%,rgba(10,43,96,0.9)_50%,rgba(22,82,156,0.82)_100%)]" />
 
-        <div className="panel-scroll relative z-10 flex h-full flex-col overflow-y-auto px-[8%] pt-[64px] pb-[84px] [scrollbar-color:rgba(125,211,252,0.45)_transparent] [scrollbar-width:thin] min-[560px]:px-5 min-[560px]:pt-[54px] min-[560px]:pb-[68px] lg:px-10 lg:pt-[72px] lg:pb-[104px]">
+        <div className="panel-scroll relative z-10 flex h-full flex-col overflow-y-auto px-[7%] pt-[64px] pb-[84px] [-webkit-overflow-scrolling:touch] [scrollbar-color:rgba(125,211,252,0.45)_transparent] [scrollbar-width:thin] sm:px-8 sm:pt-[68px] sm:pb-[92px] lg:px-10 lg:pt-[72px] lg:pb-[104px]">
           <div className="shrink-0 drop-shadow-[0_10px_24px_rgba(2,16,42,0.55)]">
             <Image
               src="/palugada-logo.png"
@@ -56,11 +56,11 @@ export default function MenuScreen() {
               width={2180}
               height={721}
               priority
-              className="h-auto w-full max-w-[240px] min-[560px]:max-w-[180px] lg:max-w-[360px]"
+              className="h-auto w-full max-w-[240px] sm:max-w-[300px] lg:max-w-[360px]"
             />
           </div>
 
-          <div className="mt-6 max-w-[410px] space-y-4 text-[14px] leading-[1.65] text-white/95 drop-shadow-[0_2px_6px_rgba(2,16,42,0.6)] min-[560px]:mt-3 min-[560px]:max-w-[min(410px,35vw)] min-[560px]:space-y-2 min-[560px]:text-[11.5px] min-[560px]:leading-[1.55] md:text-[12.5px] lg:mt-8 lg:space-y-5 lg:text-[15px] lg:leading-[1.7]">
+          <div className="mt-6 max-w-[410px] space-y-4 text-[14px] leading-[1.65] text-white/95 drop-shadow-[0_2px_6px_rgba(2,16,42,0.6)] sm:mt-6 sm:max-w-[min(410px,34vw)] sm:text-[14px] lg:mt-8 lg:space-y-5 lg:text-[15px] lg:leading-[1.7]">
             <p className="text-[1.25em] font-extrabold tracking-wide text-white">
               Halo semuanya!
             </p>
@@ -124,43 +124,6 @@ export default function MenuScreen() {
           <span>Disarankan buka di laptop/PC untuk tampilan terbaik</span>
         </p>
       </aside>
-
-      <div className="rotate-overlay fixed inset-0 z-[100] flex-col items-center justify-center gap-6 bg-[linear-gradient(160deg,#0a2f68_0%,#061a3d_60%,#04122b_100%)] px-8 text-center">
-        <Image
-          src="/palugada-logo.png"
-          alt="Palugada"
-          width={2180}
-          height={721}
-          className="h-auto w-full max-w-[200px] opacity-95"
-        />
-        <div className="rotate-hint-icon text-sky-200">
-          <svg
-            viewBox="0 0 64 64"
-            className="h-20 w-20"
-            fill="none"
-            stroke="currentColor"
-            strokeWidth="3.5"
-            strokeLinecap="round"
-            strokeLinejoin="round"
-            aria-hidden="true"
-          >
-            <rect x="20" y="6" width="24" height="52" rx="5" />
-            <path d="M28 12h8" />
-            <circle cx="32" cy="51" r="1.5" fill="currentColor" />
-          </svg>
-        </div>
-        <div>
-          <p className="text-lg font-extrabold uppercase tracking-[0.12em] text-white">
-            Putar Layar ke Landscape
-          </p>
-          <p className="mt-2 text-sm leading-relaxed text-sky-100/80">
-            Halaman ini paling seru dibuka dalam posisi miring. Putar HP kamu ke
-            landscape untuk melanjutkan. Disarankan buka di laptop/PC untuk tampilan
-            terbaik.
-          </p>
-        </div>
-        <div className="mt-2 h-1 w-24 rounded-full bg-sky-400/40" />
-      </div>
     </main>
   );
 }
