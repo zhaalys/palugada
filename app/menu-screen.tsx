@@ -150,6 +150,42 @@ export default function MenuScreen() {
         </div>
       </aside>
 
+      <div className="rotate-overlay fixed inset-0 z-[100] flex-col items-center justify-center gap-6 bg-[linear-gradient(160deg,#0a2f68_0%,#061a3d_60%,#04122b_100%)] px-8 text-center">
+        <Image
+          src="/palugada-logo.png"
+          alt="Palugada"
+          width={2180}
+          height={721}
+          className="h-auto w-full max-w-[200px] opacity-95"
+        />
+        <div className="rotate-hint-icon text-sky-200">
+          <svg
+            viewBox="0 0 64 64"
+            className="h-20 w-20"
+            fill="none"
+            stroke="currentColor"
+            strokeWidth="3.5"
+            strokeLinecap="round"
+            strokeLinejoin="round"
+            aria-hidden="true"
+          >
+            <rect x="20" y="6" width="24" height="52" rx="5" />
+            <path d="M28 12h8" />
+            <circle cx="32" cy="51" r="1.5" fill="currentColor" />
+          </svg>
+        </div>
+        <div>
+          <p className="text-lg font-extrabold uppercase tracking-[0.12em] text-white">
+            Putar Layar ke Landscape
+          </p>
+          <p className="mt-2 text-sm leading-relaxed text-sky-100/80">
+            Halaman ini paling seru dibuka dalam posisi miring. Putar HP kamu ke
+            landscape untuk melanjutkan.
+          </p>
+        </div>
+        <div className="mt-2 h-1 w-24 rounded-full bg-sky-400/40" />
+      </div>
+
     </main>
   );
 }

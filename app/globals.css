@@ -37,3 +37,32 @@ a,
 .cursor-pointer {
   cursor: url("/cursor-40.png") 5 3, auto;
 }
+
+.rotate-overlay {
+  display: none;
+}
+
+@media (orientation: portrait) and (max-width: 900px) {
+  .rotate-overlay {
+    display: flex;
+  }
+}
+
+@keyframes rotate-hint {
+  0%,
+  20% {
+    transform: rotate(0deg);
+  }
+  50%,
+  80% {
+    transform: rotate(-90deg);
+  }
+  100% {
+    transform: rotate(0deg);
+  }
+}
+
+.rotate-hint-icon {
+  animation: rotate-hint 2.4s ease-in-out infinite;
+  transform-origin: 50% 50%;
+}
